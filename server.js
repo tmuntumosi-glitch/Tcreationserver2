@@ -33,7 +33,7 @@ function read(slug) {
   } catch (e) { console.error(slug, e.message); return null; }
 }
 
-app.get('/', (req, res) => res.sendFile(path.join(__dirname, 'index.html')));
+app.get('/', (req, res) => res.send('Serveur T.creation en ligne'));
 app.get('/api/status', (req, res) => res.json({ status: 'online' }));
 
 app.get('/api/apks', (req, res) => {
